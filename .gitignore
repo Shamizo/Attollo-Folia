@@ -1,0 +1,6 @@
+target/
+com/
+net/
+META-INF/
+/config.yml
+/plugin.yml
